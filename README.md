@@ -15,11 +15,16 @@ Puis toujours dans VS Code, aller dans : View > Terminal
 copier coller dedans ce qui suit :
 uv venv
 uv pip install -r requirements.txt
-uv run python main.py
 
 ## Lancer
 uv run python main.py
-Niveaux : 2
-     niveau  etablissements  ips_moyen  ips_min  ips_max
-0  collèges             173      110.8     69.1    154.1
-1    lycées             115      112.1     69.6    153.3
+
+## Résultats
+**Niveaux : 2**
+
+| Niveau   | Établissements | IPS moyen | IPS min | IPS max |
+|----------|---------------:|----------:|--------:|--------:|
+| Collèges |            173 |     110.8 |    69.1 |   154.1 |
+| Lycées   |            115 |     112.1 |    69.6 |   153.3 |
+
+Il y a plus de collèges que de lycées
